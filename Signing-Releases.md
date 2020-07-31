@@ -86,6 +86,15 @@ KcrkELsDQcH+W5pkPDB1I8JaMQ==
 ## Previous Signing Keys
 
 ```
+pub   rsa2048/782A75A205B86B4F 2019-09-24 [SC] [expires: 2020-09-18]
+      Key fingerprint = DEA9 95FB A02A 2C80 C86A  83C6 782A 75A2 05B8 6B4F
+uid                 [ultimate] Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig 3        782A75A205B86B4F 2019-09-24  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig          66056984B7C6DE3F 2019-09-24  Alex Harsányi <AlexHarsanyi@gmail.com>
+sig          92B23370A2BC6807 2019-09-24  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+```
+
+```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
 mQENBF2J7TABCAC81xkyEgHdSUNmg23kI70/4IxWvuvnDe+w6575NFfnJxR/O8PZ
