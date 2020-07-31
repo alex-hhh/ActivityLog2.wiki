@@ -4,24 +4,23 @@ The installer produced by the Azure build is signed using [GnuPG](https://gnupg.
 
 ## The signing key
 
-The current signing key id is `782A75A205B86B4F`
+The current signing key id is `868A3A8B11EB7311`
 
-The fingerprint `DEA9 95FB A02A 2C80 C86A  83C6 782A 75A2 05B8 6B4F`
+The fingerprint `7793 3989 E85E 5057 DB10  84E7 868A 3A8B 11EB 7311`
 
 ```
-$ gpg --list-sigs 782A75A205B86B4F
-pub   rsa2048/782A75A205B86B4F 2019-09-24 [SC] [expires: 2020-09-18]
-      Key fingerprint = DEA9 95FB A02A 2C80 C86A  83C6 782A 75A2 05B8 6B4F
+pub   rsa2048/868A3A8B11EB7311 2020-07-31 [SC] [expires: 2021-07-26]
+      Key fingerprint = 7793 3989 E85E 5057 DB10  84E7 868A 3A8B 11EB 7311
 uid                 [ultimate] Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
-sig 3        782A75A205B86B4F 2019-09-24  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
-sig          66056984B7C6DE3F 2019-09-24  Alex Harsányi <AlexHarsanyi@gmail.com>
-sig          92B23370A2BC6807 2019-09-24  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig 3        868A3A8B11EB7311 2020-07-31  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig          66056984B7C6DE3F 2020-07-31  Alex Harsányi <AlexHarsanyi@gmail.com>
+sig          782A75A205B86B4F 2020-07-31  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
 ```
 
 You can retrieve the key from a keyserver using the command below, or import the key, see the end of this document for the ascii version of the key.
 
 ```
-gpg --recv-keys 782A75A205B86B4F
+gpg --recv-keys 868A3A8B11EB7311
 ```
 
 ## Verifying Signatures
@@ -43,6 +42,48 @@ This is the public key used to sign the releases.  You can save it to a file nam
 ```
 gpg --import al2_signing_key.asc
 ```
+
+```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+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
+KcrkELsDQcH+W5pkPDB1I8JaMQ==
+=4Ge4
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+## Previous Signing Keys
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
