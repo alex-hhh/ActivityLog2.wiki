@@ -17,7 +17,7 @@ git log --submodule=log --patch v1.10.2..v1.11 \
 
 # Unreleased features
 
-# Showing Session Labels on Trend Charts
+## Showing Session Labels on Trend Charts
 
 ![Imgur](https://i.imgur.com/Btxqz1c.png)
 
