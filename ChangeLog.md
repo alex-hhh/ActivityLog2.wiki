@@ -25,6 +25,7 @@ git log --submodule=log --patch v1.10.2..v1.11 \
 
 ![Imgur](https://i.imgur.com/yrjiYCI.png)
 
+![Imgur](https://i.imgur.com/Mkc740q.png)
 
 # Release 1.11 (April 2021)
 
