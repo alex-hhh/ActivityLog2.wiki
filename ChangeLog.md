@@ -143,6 +143,13 @@ of them are:
   weather data download was disabled in the "Preferences" dialog.  See also
   AB#18.
 
+## FTHR Dashboard
+
+![Imgur](https://i.imgur.com/lxdmWNQ.png)
+
+## Injury Risk Chart
+
+![Imgur](https://i.imgur.com/jgplJto.png)
 
 # Release 1.8.2
 
@@ -188,6 +195,10 @@ recommended to un-install it first before installing this version.
   plot for a data series which does not exist in the activity.
 
 * More accurate detection of hill climb and descent sections in an activity.
+
+## Model Parameters Page
+
+![Imgur](https://i.imgur.com/aGEHLKZ.png)
 
 ## Build Improvements
 
