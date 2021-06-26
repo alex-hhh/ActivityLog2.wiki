@@ -17,9 +17,6 @@ git log --submodule=log --patch v1.10.2..v1.11 \
 
 # Release 1.12 (June 2021)
 
-* fix a bug which used too many network resources when made map tile were
-  loaded (#68)
-
 * GPX export will now also export heart rate, cadence, speed, power and
   distance data when this is available.
 
@@ -35,11 +32,14 @@ git log --submodule=log --patch v1.10.2..v1.11 \
   be created and assigned labels, this feature also allows marking future
   races or other evens on the chart.
 
-* fixed a bug which caused an error to be reported when the user deleted an
-  activity (#70)
-
 * New plot type for elevation, shading the area under the plot with colors
-  that depend on the grade (more intense colors for higher grades)
+  that depend on the grade (more intense colors for higher grades) (AB#37)
+
+* fix a bug which used too many network resources when made map tile were
+  loaded (#68)
+
+* fixed a bug which caused an error to be reported when the user deleted an
+  activity (#70, AB#39)
 
 ## Showing Session Labels on Trend Charts
 
