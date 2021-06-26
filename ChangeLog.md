@@ -15,7 +15,7 @@ git log --submodule=log --patch v1.10.2..v1.11 \
     | awk '/^commit/,/^diff/ { if ($1 != "diff") { print; } }'`
 ```
 
-# Release 1.12 (June 2021)
+# Release 1.12.0 (June 2021)
 
 * GPX export will now also export heart rate, cadence, speed, power and
   distance data when this is available.
@@ -53,7 +53,7 @@ git log --submodule=log --patch v1.10.2..v1.11 \
 
 ![Imgur](https://i.imgur.com/Mkc740q.png)
 
-# Release 1.11 (April 2021)
+# Release 1.11.0 (April 2021)
 
 * Heat maps in trend charts can now render a large number of data points
   (tested with 4 million data points, or about 2500 activities, but should be
