@@ -17,6 +17,9 @@ git log --submodule=log --patch v1.10.2..v1.11 \
 
 # Release 1.12.0 (June 2021)
 
+* Added 100 meter splits as custom intervals for sessions (this is useful for
+  open water swims (#67)
+
 * GPX export will now also export heart rate, cadence, speed, power and
   distance data when this is available.
 
