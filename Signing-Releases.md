@@ -4,23 +4,23 @@ The installer produced by the Azure build is signed using [GnuPG](https://gnupg.
 
 ## The signing key
 
-The current signing key id is `868A3A8B11EB7311`
+The current signing key id is `70F685BB7C4F9DB1`
 
-The fingerprint `7793 3989 E85E 5057 DB10  84E7 868A 3A8B 11EB 7311`
+The fingerprint `C6C5 833E 427B 8E4C 3566  A00E 70F6 85BB 7C4F 9DB1`
 
 ```
-pub   rsa2048/868A3A8B11EB7311 2020-07-31 [SC] [expires: 2021-07-26]
-      Key fingerprint = 7793 3989 E85E 5057 DB10  84E7 868A 3A8B 11EB 7311
+pub   rsa2048/70F685BB7C4F9DB1 2021-06-30 [SC] [expires: 2021-12-27]
+      Key fingerprint = C6C5 833E 427B 8E4C 3566  A00E 70F6 85BB 7C4F 9DB1
 uid                 [ultimate] Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
-sig 3        868A3A8B11EB7311 2020-07-31  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
-sig          66056984B7C6DE3F 2020-07-31  Alex Harsányi <AlexHarsanyi@gmail.com>
-sig          782A75A205B86B4F 2020-07-31  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig 3        70F685BB7C4F9DB1 2021-06-30  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig          66056984B7C6DE3F 2021-06-30  Alex Harsányi <AlexHarsanyi@gmail.com>
+sig          868A3A8B11EB7311 2021-06-30  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
 ```
 
 You can retrieve the key from a keyserver using the command below, or import the key, see the end of this document for the ascii version of the key.
 
 ```
-gpg --recv-keys 868A3A8B11EB7311
+gpg --recv-keys 70F685BB7C4F9DB1
 ```
 
 ## Verifying Signatures
@@ -41,6 +41,57 @@ This is the public key used to sign the releases.  You can save it to a file nam
 
 ```
 gpg --import al2_signing_key.asc
+```
+
+```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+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
+o9WVKJ9aZIuKhJ0R4Dg9yuXftQ==
+=wPUQ
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+## Previous Signing Keys
+
+```
+pub   rsa2048/868A3A8B11EB7311 2020-07-31 [SC] [expires: 2021-07-26]
+      Key fingerprint = 7793 3989 E85E 5057 DB10  84E7 868A 3A8B 11EB 7311
+uid                 [ultimate] Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig 3        868A3A8B11EB7311 2020-07-31  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig          66056984B7C6DE3F 2020-07-31  Alex Harsányi <AlexHarsanyi@gmail.com>
+sig          782A75A205B86B4F 2020-07-31  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
 ```
 
 ```
@@ -83,7 +134,6 @@ KcrkELsDQcH+W5pkPDB1I8JaMQ==
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-## Previous Signing Keys
 
 ```
 pub   rsa2048/782A75A205B86B4F 2019-09-24 [SC] [expires: 2020-09-18]
