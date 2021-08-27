@@ -327,6 +327,10 @@ new trend charts.
   editor](https://alex-hhh.github.io/2018/05/running-and-cycling-workout-editor.html)
 * General bug-fixes
 
+## Workout Editor
+
+![Imgur](https://imgur.com/pF2AQmA.png)
+
 # Release 1.4.0
 
 In addition to general bug-fixes, the following improvements were made in this
