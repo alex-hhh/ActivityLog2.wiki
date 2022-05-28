@@ -4,23 +4,16 @@ The installer produced by the Azure build is signed using [GnuPG](https://gnupg.
 
 ## The signing key
 
-The current signing key id is `2A3F793BC206E54B`
-
-The fingerprint `2DF4 3C71 A765 556E 663F  75C4 2A3F 793B C206 E54B`
-
 ```
-pub   rsa3072/2A3F793BC206E54B 2021-12-20 [SC] [expires: 2022-06-18]
-      Key fingerprint = 2DF4 3C71 A765 556E 663F  75C4 2A3F 793B C206 E54B
+pub   rsa3072/1D678ABECB4DD970 2022-05-28 [SC] [expires: 2022-11-24]
+      Key fingerprint = A878 BE71 0236 F9B7 510B  A5F1 1D67 8ABE CB4D D970
 uid                 [ultimate] Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
-sig 3        2A3F793BC206E54B 2021-12-20  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
-sig          66056984B7C6DE3F 2021-12-20  Alex Harsányi <AlexHarsanyi@gmail.com>
-sig          70F685BB7C4F9DB1 2021-12-20  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
 ```
 
 You can retrieve the key from a keyserver using the command below, or import the key, see the end of this document for the ascii version of the key.
 
 ```
-gpg --recv-keys 2A3F793BC206E54B
+gpg --recv-keys 1D678ABECB4DD970
 ```
 
 ## Verifying Signatures
@@ -42,6 +35,66 @@ This is the public key used to sign the releases.  You can save it to a file nam
 ```
 gpg --import al2_signing_key.asc
 ```
+
+```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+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
+DVMkeeeqA/7IvEn+I/Mutez9ow==
+=0ZtL
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+## Previous Signing Keys
+
+```
+pub   rsa3072/2A3F793BC206E54B 2021-12-20 [SC] [expires: 2022-06-18]
+      Key fingerprint = 2DF4 3C71 A765 556E 663F  75C4 2A3F 793B C206 E54B
+uid                 [ultimate] Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig 3        2A3F793BC206E54B 2021-12-20  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+sig          66056984B7C6DE3F 2021-12-20  Alex Harsányi <AlexHarsanyi@gmail.com>
+sig          70F685BB7C4F9DB1 2021-12-20  Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
+```
+
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
@@ -88,7 +141,6 @@ lusqFXI2YNsjj1t1Oj0oo16kex8i0l8MFq2+3BkOj7PhuXg=
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-## Previous Signing Keys
 
 ```
 pub   rsa2048/70F685BB7C4F9DB1 2021-06-30 [SC] [expires: 2021-12-27]
