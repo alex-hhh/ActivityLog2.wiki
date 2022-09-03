@@ -1,5 +1,7 @@
 ![ActivityLog2](https://i.imgur.com/uYhOBZv.png)
 
+![Climb Analysis Tool](https://imgur.com/oNX1LQV)
+
 ![Segments](https://imgur.com/tFvI1WZ.png)
 
 ![Imgur](https://i.imgur.com/Btxqz1c.png)
@@ -23,3 +25,5 @@
 ![Imgur](https://i.imgur.com/aGEHLKZ.png)
 
 ![Workout Editor](https://imgur.com/pF2AQmA.png)
+
+
