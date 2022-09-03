@@ -1,6 +1,6 @@
 ![ActivityLog2](https://i.imgur.com/uYhOBZv.png)
 
-![Climb Analysis Tool](https://imgur.com/oNX1LQV)
+![Climb Analysis Tool](https://imgur.com/oNX1LQV.png)
 
 ![Segments](https://imgur.com/tFvI1WZ.png)
 
