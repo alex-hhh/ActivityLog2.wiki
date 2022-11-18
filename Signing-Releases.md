@@ -5,15 +5,15 @@ The installer produced by the Azure build is signed using [GnuPG](https://gnupg.
 ## The signing key
 
 ```
-pub   rsa3072/1D678ABECB4DD970 2022-05-28 [SC] [expires: 2022-11-24]
-      Key fingerprint = A878 BE71 0236 F9B7 510B  A5F1 1D67 8ABE CB4D D970
+pub   rsa3072/9A0D6618D636FBC4 2022-11-18 [SC] [expires: 2023-05-17]
+      Key fingerprint = 0F3C 7393 3D56 6DB0 EBD4  9CC0 9A0D 6618 D636 FBC4
 uid                 [ultimate] Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
 ```
 
-You can retrieve the key from a keyserver using the command below, or import the key, see the end of this document for the ascii version of the key.
+You can retrieve the key from a key server using the command below, or import the key, see the end of this document for the ascii version of the key.
 
 ```
-gpg --recv-keys 1D678ABECB4DD970
+gpg --recv-keys 9A0D6618D636FBC4
 ```
 
 ## Verifying Signatures
@@ -34,6 +34,63 @@ This is the public key used to sign the releases.  You can save it to a file nam
 
 ```
 gpg --import al2_signing_key.asc
+```
+
+```
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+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
+HM2ABxuzs+UH90S3p4E2LuGD9w==
+=ZPb3
+-----END PGP PUBLIC KEY BLOCK-----
+```
+
+
+## Previous Signing Keys
+
+```
+pub   rsa3072/1D678ABECB4DD970 2022-05-28 [SC] [expires: 2022-11-24]
+      Key fingerprint = A878 BE71 0236 F9B7 510B  A5F1 1D67 8ABE CB4D D970
+uid                 [ultimate] Alex Harsányi (ActivityLog2 Signing) <AlexHarsanyi@gmail.com>
 ```
 
 ```
@@ -83,8 +140,6 @@ DVMkeeeqA/7IvEn+I/Mutez9ow==
 =0ZtL
 -----END PGP PUBLIC KEY BLOCK-----
 ```
-
-## Previous Signing Keys
 
 ```
 pub   rsa3072/2A3F793BC206E54B 2021-12-20 [SC] [expires: 2022-06-18]
