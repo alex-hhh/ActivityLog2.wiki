@@ -41,6 +41,11 @@ git log --submodule=log --patch v1.10.2..v1.11 \
 
 * Add extra checks to prevent crashes and errors when data is missing. Graphs used to expect that data such as heart rate or power is always available, or that sport zones always exist for an activity.  This caused errors and crashes when such data was missing.
 
+
+## Updated PMC Chart
+
+![updated PMC chart](https://i.imgur.com/KBJ57jJ.png)
+
 # Release 2023.09 (September 2023)
 
 * Fix a bug where session inspector would fail to load when there were no previous UI settings saved -- this is the case in new installations, and this prevented the use of ActivityLog2 in such cases
