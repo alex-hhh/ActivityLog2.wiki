@@ -1,5 +1,7 @@
 ![ActivityLog2](https://i.imgur.com/uYhOBZv.png)
 
+![updated PMC chart](https://i.imgur.com/KBJ57jJ.png)
+
 ![Aerolab Analysis](https://i.imgur.com/lRZzESD.png)
 
 ![Climb Analysis Tool](https://imgur.com/oNX1LQV.png)
