@@ -1,5 +1,7 @@
 ![ActivityLog2](https://i.imgur.com/uYhOBZv.png)
 
+![Traffic Data](https://i.imgur.com/6lrg4xo.png)
+
 ![updated PMC chart](https://i.imgur.com/KBJ57jJ.png)
 
 ![Aerolab Analysis](https://i.imgur.com/lRZzESD.png)
