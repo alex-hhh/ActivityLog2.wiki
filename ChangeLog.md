@@ -12,18 +12,38 @@ git log --submodule=log --patch v1.10.2..v1.11 \
     | awk '/^commit/,/^diff/ { if ($1 != "diff") { print; } }'`
 ```
 
+# Release 2025.08 (August 2025)
+
+* Support for showing gear shift data recorded in FIT files.  New plots available for the charts view: front/rear gear index, front/rear gear teeth count and gear ratio.
+
+* Support reading wind speed data from FIT files recorded with the Wahoo Ace device.  More generally, the FIT reader recognizes developer fields in FIT files which are not associated with a specific application GUID.  (AB#70)
+
+* Add "Similar Routes" tab to Session Inspector, showing activities that follow the same route as the current activity.
+
+* The PMC chart how shows 6 weeks future time-line when one of the "last x days/months" option is selected (AB#78)
+
+## Bugfixes
+
+* Fixed a bug that could prevent showing the elevation profile in the map view for some activities (AB#82)
+
 # Release 2024.09 (September 2024)
 
 * Update FIT file reader to handle lap records at the start for lap swimming activities
+
 * Line up the Heart Rate and Power/Speed Reserve plot lines by using 0-150% range for the Y axis -- this makes plots easier to interpret. (AB#68)
+
 * Use distance as weight series for Grade and Elevation histograms, instead of time, since these histograms are heavily affected by time (more time would be spent on an ascending slope, where the rider goes slower, than on a descending one, creating skewed histograms) (AB#65)
+
 * Recognize Blue-tooth LE devices in FIT files, allowing them to be tracked in the Equipment tab (AB#63)
 
 ## Bugfixes
 
 * Fix a bug in the Critical Power estimation dialog, where the setting would always revert to CP3 regardless of the user choice. (AB#64)
+
 * Handle vehicle count roll over for radar traffic, since the vehicle count seems to roll over at 310 vehicles. (AB#69)
+
 * Keep highlighted the selected lap when series selection changes in the lap view (AB#67)
+
 * Fix handling of the last lap of an activity in the Map view, which could cause an error to be reported (AB#66)
 
 # Release 2024.05 (May 2024)
