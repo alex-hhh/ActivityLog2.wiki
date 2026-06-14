@@ -12,6 +12,11 @@ git log --submodule=log --patch v1.10.2..v1.11 \
     | awk '/^commit/,/^diff/ { if ($1 != "diff") { print; } }'`
 ```
 
+# Release 2026.06 (June 2026)
+
+* Fixed a bug that prevented a database upgrade to complete, rendering the application unusable (#104)
+* Also updated the device ID database file, allowing ActivityLog2 to recognize additional devices.
+
 # Release 2026.04 (April 2026)
 
 * Moved the workout editor into a standalone application, available as part of the ActivityLog2 install. It can work both with its own separate database or with the main AL2 database. (AB#80)
