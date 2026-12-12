@@ -12,6 +12,13 @@ git log --submodule=log --patch v1.10.2..v1.11 \
     | awk '/^commit/,/^diff/ { if ($1 != "diff") { print; } }'`
 ```
 
+# Release 2026.12 (December 2026)
+
+* Add a new dialog for changing the pool length for lap swimming activities (#105)
+* Fix a bug preventing importing sessions from the GUI menu (#107)
+* Fix a bug that caused an error to be shown when inspecting the climbs for a session (AB#111)
+* Fix a bug preventing deletion of sport zones (AB#112)
+
 # Release 2026.06 (June 2026)
 
 * Fixed a bug that prevented a database upgrade to complete, rendering the application unusable (#104)
